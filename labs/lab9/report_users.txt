@@ -1,0 +1,44 @@
+The user: root logs in with: /bin/bash and his home dir is: /root
+The user: daemon logs in with: /usr/sbin/nologin and his home dir is: /usr/sbin
+The user: bin logs in with: /usr/sbin/nologin and his home dir is: /bin
+The user: sys logs in with: /usr/sbin/nologin and his home dir is: /dev
+The user: sync logs in with: /bin/sync and his home dir is: /bin
+The user: games logs in with: /usr/sbin/nologin and his home dir is: /usr/games
+The user: man logs in with: /usr/sbin/nologin and his home dir is: /var/cache/man
+The user: lp logs in with: /usr/sbin/nologin and his home dir is: /var/spool/lpd
+The user: mail logs in with: /usr/sbin/nologin and his home dir is: /var/mail
+The user: news logs in with: /usr/sbin/nologin and his home dir is: /var/spool/news
+The user: uucp logs in with: /usr/sbin/nologin and his home dir is: /var/spool/uucp
+The user: proxy logs in with: /usr/sbin/nologin and his home dir is: /bin
+The user: www-data logs in with: /usr/sbin/nologin and his home dir is: /var/www
+The user: backup logs in with: /usr/sbin/nologin and his home dir is: /var/backups
+The user: list logs in with: /usr/sbin/nologin and his home dir is: /var/list
+The user: irc logs in with: /usr/sbin/nologin and his home dir is: /run/ircd
+The user: _apt logs in with: /usr/sbin/nologin and his home dir is: /nonexistent
+The user: nobody logs in with: /usr/sbin/nologin and his home dir is: /nonexistent
+The user: systemd-network logs in with: /usr/sbin/nologin and his home dir is: /
+The user: dhcpcd logs in with: /bin/false and his home dir is: /usr/lib/dhcpcd
+The user: systemd-timesync logs in with: /usr/sbin/nologin and his home dir is: /
+The user: messagebus logs in with: /usr/sbin/nologin and his home dir is: /nonexistent
+The user: sshd logs in with: /usr/sbin/nologin and his home dir is: /run/sshd
+The user: aryanvm logs in with: /bin/bash and his home dir is: /home/aryanvm
+The user: tss logs in with: /bin/false and his home dir is: /var/lib/tpm
+The user: dnsmasq logs in with: /usr/sbin/nologin and his home dir is: /var/lib/misc
+The user: avahi logs in with: /usr/sbin/nologin and his home dir is: /run/avahi-daemon
+The user: speech-dispatcher logs in with: /bin/false and his home dir is: /run/speech-dispatcher
+The user: usbmux logs in with: /usr/sbin/nologin and his home dir is: /var/lib/usbmux
+The user: cups-pk-helper logs in with: /usr/sbin/nologin and his home dir is: /nonexistent
+The user: fwupd-refresh logs in with: /usr/sbin/nologin and his home dir is: /var/lib/fwupd
+The user: geoclue logs in with: /usr/sbin/nologin and his home dir is: /var/lib/geoclue
+The user: gnome-remote-desktop logs in with: /usr/sbin/nologin and his home dir is: /var/lib/gnome-remote-desktop
+The user: saned logs in with: /usr/sbin/nologin and his home dir is: /var/lib/saned
+The user: polkitd logs in with: /usr/sbin/nologin and his home dir is: /
+The user: rtkit logs in with: /usr/sbin/nologin and his home dir is: /proc
+The user: colord logs in with: /usr/sbin/nologin and his home dir is: /var/lib/colord
+The user: Debian-gdm logs in with: /bin/false and his home dir is: /var/lib/gdm3
+The user: _flatpak logs in with: /usr/sbin/nologin and his home dir is: /nonexistent
+The user: vboxadd logs in with: /bin/false and his home dir is: /var/run/vboxadd
+The user: pizzalover logs in with: /bin/bash and his home dir is: /home/pizzalover
+root = /bin/bash
+aryanvm = /bin/bash
+pizzalover = /bin/bash
