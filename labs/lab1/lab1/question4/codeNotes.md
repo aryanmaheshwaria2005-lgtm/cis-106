@@ -18,11 +18,11 @@ is_active = True     # boolean
 ```
 
 ### Common data types:
-- ~int~: Integer numbers
-- ~float~: Decimal numbers
-- ~str~: Text (strings)
-- ~bool~: Boolean (True or False)
-- ~list~, ~tuple~, ~dict~, ~set~: Collection types
+- `int`: Integer numbers
+- `float`: Decimal numbers
+- `str`: Text (strings)
+- `bool`: Boolean (True or False)
+- `list`, `tuple`, `dict`, `set`: Collection types
 
 
 ## Control Flow
